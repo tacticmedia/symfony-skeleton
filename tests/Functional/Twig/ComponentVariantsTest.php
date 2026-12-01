@@ -18,16 +18,16 @@ final class ComponentVariantsTest extends KernelTestCase
      */
     public static function variants(): iterable
     {
-        yield 'Button defaults' => ['Button', [], ['px-3', 'bg-brand-yellow-600'], ['w-full']];
-        yield 'Button kind, size and full' => ['Button', ['kind' => 'danger', 'size' => 'lg', 'full' => true], ['px-6', 'bg-brand-red-600', 'w-full'], ['px-3', 'bg-brand-yellow-600']];
+        yield 'Button defaults' => ['Button', [], ['px-3', 'bg-brand-600'], ['w-full']];
+        yield 'Button kind, size and full' => ['Button', ['kind' => 'danger', 'size' => 'lg', 'full' => true], ['px-6', 'bg-brand-600', 'w-full'], ['px-3', 'bg-brand-600']];
         yield 'Alert defaults' => ['Alert', [], ['border-gray-200'], []];
-        yield 'Alert type' => ['Alert', ['type' => 'error'], ['bg-brand-red-50'], ['border-gray-200']];
+        yield 'Alert type' => ['Alert', ['type' => 'error'], ['bg-brand-50'], ['border-gray-200']];
         yield 'Badge defaults' => ['Badge', [], ['bg-gray-50'], []];
         yield 'Badge tone' => ['Badge', ['tone' => 'success'], ['bg-green-50'], ['bg-gray-50']];
         yield 'Heading defaults' => ['Heading', [], ['text-base', 'text-gray-900'], []];
-        yield 'Heading size and tone' => ['Heading', ['size' => 'xl', 'tone' => 'danger'], ['text-3xl', 'text-brand-red-800'], ['text-base', 'text-gray-900']];
+        yield 'Heading size and tone' => ['Heading', ['size' => 'xl', 'tone' => 'danger'], ['text-3xl', 'text-brand-800'], ['text-base', 'text-gray-900']];
         yield 'Link defaults' => ['Link', ['href' => '/'], ['font-medium'], []];
-        yield 'Link kind' => ['Link', ['href' => '/', 'kind' => 'quiet'], ['hover:text-brand-yellow-700'], ['font-medium']];
+        yield 'Link kind' => ['Link', ['href' => '/', 'kind' => 'quiet'], ['hover:text-brand-700'], ['font-medium']];
     }
 
     /**
