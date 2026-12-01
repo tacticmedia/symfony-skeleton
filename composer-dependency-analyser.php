@@ -43,6 +43,6 @@ return new Configuration()
     ->ignoreErrorsOnPackages(['symfony/dotenv'], [ErrorType::PROD_DEPENDENCY_ONLY_IN_DEV])
     // polyfill-ctype is replaced, so Twig needs the extension.
     ->ignoreErrorsOnExtensions(['ext-ctype'], [ErrorType::PROD_DEPENDENCY_ONLY_IN_DEV])
-    // iconv replaces its polyfill; apcu backs cache.system; xsl backs inky_to_html.
-    ->ignoreErrorsOnExtensions(['ext-apcu', 'ext-iconv', 'ext-xsl'], [ErrorType::UNUSED_DEPENDENCY])
+    // iconv replaces its polyfill; xsl backs inky_to_html.
+    ->ignoreErrorsOnExtensions(['ext-iconv', 'ext-xsl'], [ErrorType::UNUSED_DEPENDENCY])
 ;

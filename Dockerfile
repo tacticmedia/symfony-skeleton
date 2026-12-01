@@ -18,7 +18,7 @@ COPY --link --from=supercronic /supercronic /usr/local/bin/supercronic
 COPY --link frankenphp/Caddyfile frankenphp/crontab /etc/frankenphp/
 
 # Base FrankenPHP image
-FROM dunglas/frankenphp:1.13.4-php8.5-trixie AS frankenphp_base
+FROM dunglas/frankenphp:1.14.0-php8.6-trixie AS frankenphp_base
 
 SHELL ["/bin/bash", "-euxo", "pipefail", "-c"]
 
@@ -33,11 +33,14 @@ RUN <<-EOF
         git
     install-php-extensions \
         @composer \
-        apcu \
         intl \
+        mbstring \
         pcntl \
         xsl \
         zip
+    # shortcut: APCu 5.1.28 does not build on PHP 8.6. When PECL has a release that does,
+    # uncomment this and move ext-apcu from suggest back to require in composer.json.
+    # install-php-extensions apcu
     rm -rf /var/lib/apt/lists/*
 EOF
 
@@ -85,7 +88,9 @@ RUN <<-EOF
     apt-get install -y --no-install-recommends libnss3-tools nodejs npm
     mv "$PHP_INI_DIR/php.ini-development" "$PHP_INI_DIR/php.ini"
     # gd: tacticmedia/qa-bundle
-    install-php-extensions gd xdebug
+    install-php-extensions gd
+    # shortcut: Xdebug 3.5 does not support PHP 8.6, uncomment when PECL has a 3.6 stable release.
+    # install-php-extensions xdebug
     git config --system --add safe.directory /app
     # Chromium reads NSS, not the system bundle. Caddy only installs the CA into a
     # database that already exists, so create an empty one for it to write to.

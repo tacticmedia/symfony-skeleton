@@ -4,6 +4,8 @@ mercure:
             url: '%env(default::MERCURE_URL)%'
             public_url: '%env(default::MERCURE_PUBLIC_URL)%'
             protocol_version: '1.0'
+            # The hub's default. In debug mode the bundle falls back to "mercure_access_token", which the hub ignores.
+            cookie_name: '__Secure-mercure_access_token'
             jwt:
                 secret: '%env(MERCURE_JWT_SECRET)%'
                 publish: '*'

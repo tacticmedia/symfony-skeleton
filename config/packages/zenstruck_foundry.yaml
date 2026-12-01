@@ -11,6 +11,9 @@ when@dev: &dev
             default_namespace: 'Tests\Factory'
         make_story:
             default_namespace: 'Tests\Story'
+        orm:
+            reset:
+                mode: 'auto'
 
     services:
         _defaults:
