@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b416c8701dc8042c9272f44d237d876e",
+    "content-hash": "56461268c000f576036ff8434f9767a9",
     "packages": [
         {
             "name": "async-aws/core",
@@ -12539,16 +12539,16 @@
         },
         {
             "name": "phpstan/phpstan-phpunit",
-            "version": "2.1.5",
+            "version": "2.1.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpstan-phpunit.git",
-                "reference": "f161708d8f2c530d4368fad51cfa98dcef80ee9c"
+                "reference": "80d6e8edd4d0e24c7dea617b9f6eedf2ed3f5099"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/f161708d8f2c530d4368fad51cfa98dcef80ee9c",
-                "reference": "f161708d8f2c530d4368fad51cfa98dcef80ee9c",
+                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/80d6e8edd4d0e24c7dea617b9f6eedf2ed3f5099",
+                "reference": "80d6e8edd4d0e24c7dea617b9f6eedf2ed3f5099",
                 "shasum": ""
             },
             "require": {
@@ -12591,10 +12591,10 @@
             ],
             "support": {
                 "issues": "https://github.com/phpstan/phpstan-phpunit/issues",
-                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.5"
+                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.6"
             },
-            "time": "2026-11-28T23:18:07+00:00",
-            "published-time": "2026-11-29T19:06:49+00:00"
+            "time": "2026-12-01T08:02:02+00:00",
+            "published-time": "2026-12-01T08:03:38+00:00"
         },
         {
             "name": "phpstan/phpstan-symfony",
@@ -13837,12 +13837,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/Roave/SecurityAdvisories.git",
-                "reference": "d07baa722cb58e02943f99da715706cf1f444911"
+                "reference": "7217dd5e5d0731b78e94aa787a2af8a040818800"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/d07baa722cb58e02943f99da715706cf1f444911",
-                "reference": "d07baa722cb58e02943f99da715706cf1f444911",
+                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/7217dd5e5d0731b78e94aa787a2af8a040818800",
+                "reference": "7217dd5e5d0731b78e94aa787a2af8a040818800",
                 "shasum": ""
             },
             "conflict": {
@@ -14472,7 +14472,7 @@
                 "noumo/easyii": "<=0.9",
                 "novaksolutions/infusionsoft-php-sdk": "<1",
                 "novosga/novosga": "<=2.2.12",
-                "nukeviet/nukeviet": "<4.6.00",
+                "nukeviet/nukeviet": ">=0",
                 "nyholm/psr7": "<1.6.1",
                 "nystudio107/craft-seomatic": "<3.4.12",
                 "nzedb/nzedb": "<0.8",
@@ -14646,6 +14646,7 @@
                 "setasign/fpdi": "<2.6.7",
                 "sfroemken/url_redirect": "<=1.2.1",
                 "sgalinski/sg-cookie-optin": "<7.4.6|>=8,<8.1.12",
+                "shardj/zf1-future": "<1.27.2",
                 "sheng/yiicms": "<1.2.1",
                 "shlinkio/shlink": "<=5.0.1",
                 "shopper/cart": "<2.8",
@@ -14815,7 +14816,11 @@
                 "t3g/analytics": "<1.1.1",
                 "t3g/svg-sanitizer": "<1.0.3",
                 "t3s/content-consent": "<1.0.3|>=2,<2.0.2",
+                "tastyigniter/core": "<4.4.4",
                 "tastyigniter/tastyigniter": "<4.3.1",
+                "tastyigniter/ti-ext-payregister": "<4.3.1",
+                "tastyigniter/ti-ext-user": "<4.2",
+                "tastyigniter/ti-theme-orange": "<4.3",
                 "tcg/voyager": "<=1.8",
                 "tecnickcom/tc-lib-pdf-font": "<2.6.4",
                 "tecnickcom/tcpdf": "<6.8",
@@ -15054,8 +15059,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-30T15:01:55+00:00",
-            "published-time": "2026-11-30T15:02:01+00:00"
+            "time": "2026-12-01T05:41:31+00:00",
+            "published-time": "2026-12-01T05:41:36+00:00"
         },
         {
             "name": "sebastian/cli-parser",
@@ -17636,16 +17641,16 @@
         },
         {
             "name": "zenstruck/foundry",
-            "version": "v2.17.0",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/zenstruck/foundry.git",
-                "reference": "af9a39400231bf92ea128235b81b30c2287443ba"
+                "reference": "47fb82606cffb570f8b4fdb201cb307f238b9bbf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/zenstruck/foundry/zipball/af9a39400231bf92ea128235b81b30c2287443ba",
-                "reference": "af9a39400231bf92ea128235b81b30c2287443ba",
+                "url": "https://api.github.com/repos/zenstruck/foundry/zipball/47fb82606cffb570f8b4fdb201cb307f238b9bbf",
+                "reference": "47fb82606cffb570f8b4fdb201cb307f238b9bbf",
                 "shasum": ""
             },
             "require": {
@@ -17748,7 +17753,7 @@
             ],
             "support": {
                 "issues": "https://github.com/zenstruck/foundry/issues",
-                "source": "https://github.com/zenstruck/foundry/tree/v2.17.0"
+                "source": "https://github.com/zenstruck/foundry/tree/v2.17.1"
             },
             "funding": [
                 {
@@ -17760,8 +17765,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-18T11:18:19+00:00",
-            "published-time": "2026-11-18T11:18:24+00:00"
+            "time": "2026-12-01T10:51:29+00:00",
+            "published-time": "2026-12-01T10:51:36+00:00"
         }
     ],
     "aliases": [],
