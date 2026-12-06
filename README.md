@@ -1,6 +1,6 @@
 # Tactic Media Skeleton
 
-A Symfony 8.1 starter kit on PHP 8.5, FrankenPHP and PostgreSQL.
+A Symfony 8.2 starter kit on PHP 8.6, FrankenPHP and PostgreSQL.
 
 ## Features
 
